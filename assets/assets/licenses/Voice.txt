@@ -1,0 +1,14 @@
+The English voice
+
+The sound files in assets/audio/en are computer-made. No real person's voice was copied for this app.
+
+They were made with these open works, with thanks:
+
+- Kokoro-82M, a speech model by hexgrad. Apache License 2.0.
+- The Nepali voice "ne-google_low" of Mimic 3 by Mycroft AI, made from the "Crowdsourced high-quality
+  Nepali speech data set" by Google (OpenSLR 43). Creative Commons Attribution-ShareAlike 4.0:
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changed: only the colour of its sound was used, to give the English voice a light Nepali accent.
+- WavLM by Microsoft. MIT License, and Creative Commons Attribution-ShareAlike 3.0.
+
+The sound files may be shared under Creative Commons Attribution-ShareAlike 4.0.
